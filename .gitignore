@@ -1,0 +1,7 @@
+.env
+package.json
+package-lock.json
+node_modules
+dist
+./client/src/package.json
+./client/src/package-lock.json
