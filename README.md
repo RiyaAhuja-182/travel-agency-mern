@@ -26,7 +26,7 @@ A full-stack travel booking platform built with MongoDB, Express, React, and Nod
 
 ## 🛠️ Tech Stack
 
-**Frontend:** React 18.2, Vite 5.1, React Router 6.22, Tailwind CSS v4  
+**Frontend:** React 18.2, Vite 5.1, React Router 6.22,  Tailwind CSS v4  
 **Backend:** Node.js, Express 4.21, Mongoose, CORS, dotenv  
 **Database:** MongoDB Atlas
 
