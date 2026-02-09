@@ -7,6 +7,8 @@ import DestinationDetail from './pages/DestinationDetail/DestinationDetail'
 import Contact from './pages/Contact/Contact'
 import About from './pages/About/About'
 import Booking from './pages/Booking/Booking'
+import MyBookings from './pages/MyBookings/MyBookings'
+import AdminContacts from './pages/AdminContacts/AdminContacts'
 
 function App() {
   return (
@@ -19,6 +21,8 @@ function App() {
         <Route path="/contact" element={<Contact />} />
         <Route path="/about" element={<About />} />
         <Route path="/booking" element={<Booking />} />
+        <Route path="/my-bookings" element={<MyBookings />} />
+        <Route path="/admin/contacts" element={<AdminContacts />} />
       </Routes>
     </Layout>
   )

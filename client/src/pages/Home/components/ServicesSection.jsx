@@ -5,21 +5,21 @@ const ServicesSection = () => {
     {
       id: 1,
       title: "Customized Travel Packages",
-      icon: "https://www.svgrepo.com/show/494028/package.svg",
+      icon: "https://api.iconify.design/mdi:package-variant.svg?color=%233b82f6&width=64&height=64",
       description: "We craft personalized experiences tailored to your preferences and budget.",
       items: ["Personalized Itineraries", "Expert Planning", "Exclusive Deals"]
     },
     {
       id: 2,
       title: "Top Destinations",
-      icon: "https://www.svgrepo.com/show/511189/map-pin.svg", 
+      icon: "https://api.iconify.design/mdi:map-marker.svg?color=%233b82f6&width=64&height=64", 
       description: "Explore our curated selection of breathtaking locations around the world.",
       items: ["Global Reach", "Unique Experiences", "Comprehensive Guides"]
     },
     {
       id: 3,
       title: "24/7 Customer Support",
-      icon: "https://www.svgrepo.com/show/506715/headphones.svg",
+      icon: "https://api.iconify.design/mdi:headset.svg?color=%233b82f6&width=64&height=64",
       description: "Our dedicated team is always available to assist with any travel needs.",
       items: ["24/7 Assistance", "Travel Insurance", "Easy Booking"]
     }

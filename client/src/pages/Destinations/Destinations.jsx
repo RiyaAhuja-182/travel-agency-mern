@@ -11,7 +11,7 @@ const allDestinations = [
     highlights: "City tours, cultural experiences, historical sites",
     price: "Starting at ₹80,000",
     category: "Europe",
-    image: "https://images.unsplash.com/photo-1493707553966-283afac8c358?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80",
+    image: "https://images.unsplash.com/photo-1467269204594-9661b134dd2b?q=80&w=1470&auto=format&fit=crop",
     rating: 4.8
   },
   {
@@ -88,7 +88,7 @@ const allDestinations = [
     highlights: "Natural wonders, historical sites, vibrant cities",
     price: "Starting at ₹90,000",
     category: "South America",
-    image: "https://images.unsplash.com/photo-1591979142828-151cbb40c0d2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=687&q=80",
+    image: "https://images.unsplash.com/photo-1483729558449-99ef09a8c325?q=80&w=1470&auto=format&fit=crop",
     rating: 4.8
   }
 ]

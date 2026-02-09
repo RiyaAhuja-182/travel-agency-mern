@@ -5,3 +5,21 @@ node_modules
 dist
 ./client/src/package.json
 ./client/src/package-lock.json
+# node modules
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# env files
+.env
+client/.env
+server/.env
+
+# build files
+dist/
+client/dist/
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*

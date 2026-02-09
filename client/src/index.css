@@ -1,8 +1,12 @@
+@import "tailwindcss";
+
 @import url("https://fonts.googleapis.com/css2?family=Dosis:wght@200..800&family=Nanum+Gothic&display=swap");
 
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@theme {
+  --color-primary: #3b82f6;
+  --color-primary-dark: #2563eb;
+  --color-secondary: #1e293b;
+}
 
 @layer base {
   html {

@@ -50,6 +50,7 @@ const Navbar = () => {
             <li><Link to="/destinations" className="text-secondary text-base hover:text-primary transition-colors py-1.5">Destinations</Link></li>
             <li><Link to="/about" className="text-secondary text-base hover:text-primary transition-colors py-1.5">About Us</Link></li>
             <li><Link to="/contact" className="text-secondary text-base hover:text-primary transition-colors py-1.5">Contact</Link></li>
+            <li><Link to="/my-bookings" className="text-secondary text-base hover:text-primary transition-colors py-1.5">My Bookings</Link></li>
             <li><Link to="/booking" className="btn btn-primary text-base py-1.5 px-4">Book Now</Link></li>
           </ul>
         </div>
@@ -62,6 +63,7 @@ const Navbar = () => {
             <Link to="/destinations" className="block py-2 px-3 rounded-md text-secondary hover:bg-gray-100">Destinations</Link>
             <Link to="/about" className="block py-2 px-3 rounded-md text-secondary hover:bg-gray-100">About Us</Link>
             <Link to="/contact" className="block py-2 px-3 rounded-md text-secondary hover:bg-gray-100">Contact</Link>
+            <Link to="/my-bookings" className="block py-2 px-3 rounded-md text-secondary hover:bg-gray-100">My Bookings</Link>
             <Link to="/booking" className="block py-2 px-3 bg-primary text-white rounded-md">Book Now</Link>
           </div>
         </div>
